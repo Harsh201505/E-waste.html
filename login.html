@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      color: #23463f;
+    }
+    .login-container {
+      background: #23463f;
+      color: #fff;
+      width: 350px;
+      margin: 80px auto;
+      padding: 40px 30px 30px 30px;
+      border-radius: 16px;
+      box-shadow: 0 8px 40px rgba(0,0,0,0.13);
+    }
+    .login-container h2 {
+      text-align: center;
+      color: #08ffd1;
+      margin-bottom: 20px;
+    }
+    .login-container label {
+      display: block;
+      margin-top: 15px;
+      color: #08ffd1;
+      font-size: 16px;
+    }
+    .login-container input {
+      width: 100%;
+      height: 35px;
+      border: none;
+      border-radius: 6px;
+      padding-left: 8px;
+      margin-top: 7px;
+    }
+    .login-container button {
+      width: 100%;
+      margin-top: 22px;
+      height: 38px;
+      border: none;
+      border-radius: 8px;
+      background: #08ffd1;
+      color: #23463f;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    .login-container button:hover {
+      background: #06c9b8;
+    }
+    .login-container .note {
+      margin-top: 16px;
+      text-align: right;
+      font-size: 15px;
+    }
+    .login-container .note a {
+      color: #08ffd1;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <h2>Login</h2>
+    <form action="dashboard.html" method="get">
+      <label for="username">Username</label>
+      <input type="text" id="username" name="username" placeholder="Enter your username" required />
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" placeholder="Enter your password" required />
+      <button type="submit">Login</button>
+      <p class="note">Forgot <a href="#">password?</a></p>
+    </form>
+  </div>
+</body>
+</html>
